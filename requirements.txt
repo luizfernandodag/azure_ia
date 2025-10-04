@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+openai>=0.28.0
+aiohttp
+pandas
+pytest
+python-dotenv
